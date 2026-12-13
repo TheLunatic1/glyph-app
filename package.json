@@ -1,12 +1,12 @@
 {
   "name": "glyph-app",
   "version": "1.0.1",
-  "description": "Glyph Mobile \u2014 Secure SSH & Server Management for Android & iOS",
+  "description": "Glyph Mobile — Secure SSH & Server Management for Android & iOS",
   "author": "TheLunatic1 (Salman Toha)",
   "license": "Apache-2.0",
   "main": "index.js",
   "scripts": {
-    "start": "node initiate && node initiate && node initiate && expo start",
+    "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
